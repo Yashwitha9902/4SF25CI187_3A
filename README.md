@@ -1,7 +1,9 @@
 # Google Play Store Apps — Exploratory Data Analysis & Feature Engineering
 
-**Name:** YASHWITHAS 
+**Name:** YASHWITHA
+
 **USN:** 4SF25CI187 
+
 **Section:** 3A
 
 ## Project Overview
